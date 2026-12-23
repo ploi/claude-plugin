@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ploi": {
+      "type": "http",
+      "url": "https://ploi.io/api/mcp"
+    }
+  }
+}

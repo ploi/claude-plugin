@@ -1,0 +1,16 @@
+{
+  "name": "ploi",
+  "description": "The official Claude Code plugin from Ploi.",
+  "owner": {
+    "name": "Ploi",
+    "url": "https://ploi.io"
+  },
+  "plugins": [
+    {
+      "name": "ploi",
+      "source": "./",
+      "description": "Deploy sites, set up new ones and patch your servers on Ploi from Claude Code.",
+      "category": "deployment"
+    }
+  ]
+}

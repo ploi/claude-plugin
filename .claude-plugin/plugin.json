@@ -1,0 +1,19 @@
+{
+  "name": "ploi",
+  "displayName": "Ploi",
+  "version": "1.0.0",
+  "description": "Deploy sites, set up new ones and patch your servers on Ploi from Claude Code.",
+  "author": {
+    "name": "Ploi",
+    "url": "https://ploi.io"
+  },
+  "homepage": "https://ploi.io/mcp",
+  "repository": "https://github.com/ploi/claude-plugin",
+  "license": "MIT",
+  "keywords": ["ploi", "server-management", "deployment", "laravel", "php", "devops"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://ploi.io/mcp",
+  "supportUrl": "https://ploi.io/contact",
+  "privacyPolicyUrl": "https://ploi.io/privacy-policy",
+  "termsOfServiceUrl": "https://ploi.io/terms-of-service"
+}
